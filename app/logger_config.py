@@ -32,5 +32,6 @@ def log_config():
         retention="1 month",
         serialize=True,
         enqueue=True,
+        format=format,
     )
     logging.basicConfig(handlers=[InterceptHandler()], level=0, force=True)

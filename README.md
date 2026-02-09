@@ -97,6 +97,14 @@ pytest
 
 ![er-diagram](er.png)
 
+## Метрики Prometheus
+
+По адресу http://localhost:3000 доступен сервис grafana со следующими графиками:
+- Запросы в секунду
+- Частота запросов по эндпоинтам
+- Статистика ошибок
+- P95 latency
+
 ## Дополнительно
 - Миграции: файлы Alembic находятся в `app/alembic/versions`.
 - Логи пишутся в папку `logs` (см. `docker-compose.yml` и `app/logger_config.py`).
